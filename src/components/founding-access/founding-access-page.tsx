@@ -1,4 +1,5 @@
 import {
+  CalCTA,
   CalLink,
   Container,
   CTA,
@@ -86,9 +87,9 @@ function FoundingHero() {
             <CTA href={REQUEST_MAILTO} variant="primary" size="lg">
               Request founding access.
             </CTA>
-            <CTA href="/contact" variant="secondary" size="lg">
+            <CalCTA variant="secondary" size="lg">
               Talk to us.
-            </CTA>
+            </CalCTA>
           </div>
         </Reveal>
 
@@ -236,9 +237,9 @@ function Floor() {
             <CTA href={REQUEST_MAILTO} variant="primary" size="lg">
               Request founding access.
             </CTA>
-            <CTA href="/contact" variant="secondary" size="lg">
+            <CalCTA variant="secondary" size="lg">
               Talk to us.
-            </CTA>
+            </CalCTA>
           </div>
         </Reveal>
 

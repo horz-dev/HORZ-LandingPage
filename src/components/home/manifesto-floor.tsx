@@ -1,4 +1,4 @@
-import { Container, CTA, Datum, Eyebrow, Reveal } from "@/components/ui";
+import { CalCTA, Container, CTA, Datum, Eyebrow, Reveal } from "@/components/ui";
 
 /**
  * §8.9 — Manifesto / CTA, the warm floor. The descent ends on `horizon-floor`,
@@ -54,9 +54,9 @@ export function ManifestoFloor() {
               <CTA href="/founding-access" variant="primary" size="lg">
                 Request founding access.
               </CTA>
-              <CTA href="/contact" variant="secondary" size="lg">
+              <CalCTA variant="secondary" size="lg">
                 Talk to us.
-              </CTA>
+              </CalCTA>
             </div>
           </Reveal>
 

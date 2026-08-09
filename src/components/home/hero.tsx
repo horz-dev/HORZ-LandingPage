@@ -9,7 +9,7 @@ import {
   animate as animateValue,
   type Variants,
 } from "framer-motion";
-import { CTA } from "@/components/ui";
+import { CalCTA, CTA } from "@/components/ui";
 import { STRATA } from "@/lib/nav-data";
 import { ease } from "@/lib/motion";
 
@@ -159,9 +159,9 @@ export function Hero() {
             <CTA href="/founding-access" variant="primary" size="lg">
               Request founding access.
             </CTA>
-            <CTA href="/contact" variant="secondary" size="lg">
+            <CalCTA variant="secondary" size="lg">
               Talk to us.
-            </CTA>
+            </CalCTA>
           </div>
 
           <p className="index mt-8 text-ink-faint">

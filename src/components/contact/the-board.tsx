@@ -23,8 +23,8 @@ const LINE = ease.line as unknown as Bezier;
  *
  * Every line's mailto is temporarily the one working inbox (CONTACT_EMAIL,
  * subject-tagged per channel — see lib/contact.ts) until the horz.dev mail
- * provider is provisioned; the booking slot is live Cal.com (click-popup via
- * CalLink); response-time targets, the brand-kit URL, and /careers stay
+ * provider is provisioned; every Talk to us trigger is the live Cal booking
+ * (click-popup via CalLink); response-time targets, the brand-kit URL, and /careers stay
  * [PLACEHOLDER].
  */
 
@@ -283,12 +283,7 @@ export function TheBoard() {
             standalone="Hand back the whole back office, at any size."
             stamp={<StaffedStamp />}
             cta={
-              <>
-                <FlareLink href={mailtoHref("Talk to us")} className="index uppercase">
-                  Talk to us →
-                </FlareLink>
-                <CalLink className="index uppercase">Book a call →</CalLink>
-              </>
+              <CalLink className="index uppercase">Talk to us →</CalLink>
             }
           >
             <BoardCore />

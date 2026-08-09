@@ -57,7 +57,6 @@ export const NAV_UTILITY = {
   primary: "Request access.",
   primaryHref: "/founding-access",
   secondary: "Talk to us.",
-  secondaryHref: "/contact",
 };
 
 /** The footer directory (§2) — each column a mini-stratum with a mono index. */

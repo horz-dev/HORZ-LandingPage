@@ -3,8 +3,9 @@ import type { Theme } from "./theme";
 /**
  * Cal.com booking — the "book a slot" channel (content/08 line 02).
  *
- * One constant rules every trigger: CAL_LINK is what contact line 02, the
- * pricing tiers, and founding access all point at. The embed opens as a
+ * One constant rules every trigger: CAL_LINK is what every "Talk to us" on the
+ * site points at — nav, page floors, pricing tiers, contact line 02, founding
+ * access. The conversation starts on the calendar, not in an inbox. The embed opens as a
  * click-popup (never inline: the month-view calendar is a foreign UI block
  * and would break the strata grammar), themed per the live Night/Day toggle
  * with the flare as Cal's brand colour. Every trigger keeps a plain
