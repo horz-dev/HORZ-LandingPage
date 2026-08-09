@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {
+  CalCTA,
   Container,
   CTA,
   Datum,
@@ -447,9 +448,9 @@ function CtaFloor({ fn }: { fn: FunctionPage }) {
             <CTA href="/founding-access" variant="primary" size="lg">
               Request founding access.
             </CTA>
-            <CTA href="/contact" variant="secondary" size="lg">
+            <CalCTA variant="secondary" size="lg">
               Talk to us.
-            </CTA>
+            </CalCTA>
           </div>
         </Reveal>
 

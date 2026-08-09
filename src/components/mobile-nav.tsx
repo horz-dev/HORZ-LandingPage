@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { InlineLockup } from "@/components/brand";
-import { CTA, Eyebrow, Datum } from "@/components/ui";
+import { CalCTA, CTA, Eyebrow, Datum } from "@/components/ui";
 import { NAV_UTILITY, STRATA } from "@/lib/nav-data";
 import { duration, ease } from "@/lib/motion";
 
@@ -152,9 +152,9 @@ export function MobileNav({
                 <CTA href={NAV_UTILITY.primaryHref} variant="primary" size="lg" block onClick={onClose}>
                   {NAV_UTILITY.primary}
                 </CTA>
-                <CTA href={NAV_UTILITY.secondaryHref} variant="secondary" size="lg" block onClick={onClose}>
+                <CalCTA variant="secondary" size="lg" block onClick={onClose}>
                   {NAV_UTILITY.secondary}
-                </CTA>
+                </CalCTA>
               </div>
             </div>
           </motion.aside>

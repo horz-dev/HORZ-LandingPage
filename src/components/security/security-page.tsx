@@ -1,4 +1,5 @@
 import {
+  CalCTA,
   Container,
   CTA,
   Datum,
@@ -348,9 +349,9 @@ function Floor() {
 
         <Reveal delay={0.12}>
           <div className="mt-10 flex flex-wrap items-center gap-4">
-            <CTA href="/contact" variant="primary" size="lg">
+            <CalCTA variant="primary" size="lg">
               Talk to us.
-            </CTA>
+            </CalCTA>
             <CTA href="/founding-access" variant="secondary" size="lg">
               Request founding access.
             </CTA>

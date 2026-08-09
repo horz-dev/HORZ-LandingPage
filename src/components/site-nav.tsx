@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { InlineLockup, MenuGlyph } from "@/components/brand";
 import { MobileNav } from "@/components/mobile-nav";
-import { CTA } from "@/components/ui";
+import { CalCTA, CTA } from "@/components/ui";
 import { NAV_UTILITY, STRATA } from "@/lib/nav-data";
 import { ease } from "@/lib/motion";
 
@@ -15,8 +15,9 @@ import { ease } from "@/lib/motion";
  * transparent bar; on scroll past the hero it seats (bg 80% + blur, hairline
  * sharpens). Left: the inline lockup (no glyph — noise here, §3). Center: the
  * three links, the active route carrying a persistent 1px flare tick. Right:
- * Talk to us (ghost) + Request access (the founding-access lead capture; the
- * old Log in / self-serve motion is retired pre-launch — no empty product).
+ * Talk to us (ghost, opens the Cal booking popup) + Request access (the
+ * founding-access lead capture; the old Log in / self-serve motion is retired
+ * pre-launch — no empty product).
  *
  * `heroOverlay` is the homepage rule: the hero owns the one flare CTA above the
  * fold, so the nav's primary stays ghost until you scroll past it — two flare
@@ -187,9 +188,9 @@ export function SiteNav({ heroOverlay = false }: { heroOverlay?: boolean }) {
 
           {/* right cluster (desktop) */}
           <div className="hidden items-center gap-2 lg:flex">
-            <CTA href={NAV_UTILITY.secondaryHref} variant="ghost" size="sm">
+            <CalCTA variant="ghost" size="sm">
               {NAV_UTILITY.secondary}
-            </CTA>
+            </CalCTA>
             <CTA
               href={NAV_UTILITY.primaryHref}
               variant={primaryFilled ? "primary" : "secondary"}

@@ -1,4 +1,4 @@
-import { CalLink, Container, CTA, Datum, Eyebrow, FlareLink, Reveal } from "@/components/ui";
+import { CalCTA, CalLink, Container, CTA, Datum, Eyebrow, Reveal } from "@/components/ui";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { Objections } from "@/components/function-page/objections";
@@ -12,11 +12,10 @@ import { PricingHero } from "./pricing-hero";
  *
  * Founder-approved Phase-5b presentation: commit to the model, defer only the
  * numbers — the price slot reads "Founding pricing — set with our first customers"
- * (never "coming soon"), and one conversion motion everywhere, Talk to us → /contact
- * (a founder, not a queue), so no lead is lost. Real dollar figures stay
- * [PLACEHOLDER] until set with the first customers. Copy verbatim from content/04.
- * The conversation motion now carries a second, direct channel: Book a call →
- * opens the Cal.com popup (CalLink) beside every Talk to us.
+ * (never "coming soon"), and one conversion motion everywhere, Talk to us →
+ * the Cal booking popup (a founder on the calendar, not a queue), so no lead is
+ * lost. Real dollar figures stay [PLACEHOLDER] until set with the first
+ * customers. Copy verbatim from content/04.
  */
 export function PricingPage() {
   return (
@@ -153,10 +152,7 @@ function Tiers() {
                     <LayerMeter filled={t.filled} />
                     <p className="caption text-ink-faint md:text-right">{PRICE_SLOT}</p>
                     <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2 md:justify-end">
-                      <FlareLink href="/contact" className="index uppercase">
-                        Talk to us →
-                      </FlareLink>
-                      <CalLink className="index uppercase">Book a call →</CalLink>
+                      <CalLink className="index uppercase">Talk to us →</CalLink>
                     </div>
                   </div>
                 </div>
@@ -302,10 +298,7 @@ function FoundingPricing() {
         </Reveal>
         <Reveal delay={0.14}>
           <div className="mt-8 flex flex-wrap items-baseline gap-x-6 gap-y-2">
-            <FlareLink href="/contact" className="ui-label">
-              Talk to us →
-            </FlareLink>
-            <CalLink className="ui-label">Book a call →</CalLink>
+            <CalLink className="ui-label">Talk to us →</CalLink>
           </div>
         </Reveal>
       </Container>
@@ -331,10 +324,7 @@ function AboveScale() {
         </Reveal>
         <Reveal delay={0.1}>
           <div className="mt-8 flex flex-wrap items-baseline gap-x-6 gap-y-2">
-            <FlareLink href="/contact" className="ui-label">
-              Talk to us →
-            </FlareLink>
-            <CalLink className="ui-label">Book a call →</CalLink>
+            <CalLink className="ui-label">Talk to us →</CalLink>
           </div>
         </Reveal>
       </Container>
@@ -429,9 +419,9 @@ function Floor() {
 
         <Reveal delay={0.12}>
           <div className="mt-10 flex flex-wrap items-center gap-4">
-            <CTA href="/contact" variant="primary" size="lg">
+            <CalCTA variant="primary" size="lg">
               Talk to us.
-            </CTA>
+            </CalCTA>
             <CTA href="/founding-access" variant="secondary" size="lg">
               Request founding access.
             </CTA>
